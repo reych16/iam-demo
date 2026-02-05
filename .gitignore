@@ -1,10 +1,18 @@
-HELP.md
-target/
-.mvn/wrapper/maven-wrapper.jar
+### macOS ###
+.DS_Store
+
+### Maven ###
+/target/
 !**/src/main/**/target/
 !**/src/test/**/target/
 
-### STS ###
+### Maven Wrapper ###
+.mvn/wrapper/maven-wrapper.jar
+
+### Spring Boot ###
+HELP.md
+
+### STS (Spring Tool Suite) ###
 .apt_generated
 .classpath
 .factorypath
@@ -14,7 +22,7 @@ target/
 .sts4-cache
 
 ### IntelliJ IDEA ###
-.idea
+.idea/
 *.iws
 *.iml
 *.ipr
@@ -31,3 +39,10 @@ build/
 
 ### VS Code ###
 .vscode/
+
+### Logs ###
+*.log
+
+### OS / Temp ###
+*.tmp
+*.swp
